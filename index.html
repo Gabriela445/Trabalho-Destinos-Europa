@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Trabalho 1</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+      gap: 20px;
+      width: 100%;
+      max-width: 1100px;
+      margin-top: 30px;
+}
+
+    .card {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+    transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h2 {
+      margin: 15px 0;
+    }
+
+    .card p {
+      color: #555;
+      font-size: 14px;
+    }
+
+    .card button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .card button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Destinos Turísticos da Europa</h1>
+
+  <div class="container">
+    <div class="card">
+      <img src="https://s2.glbimg.com/Z0fQYp2tUwq5CQiUkhTz6WFOWYo=/620x550/e.glbimg.com/og/ed/f/original/2018/07/13/bruges.jpg" alt="Bruges">
+      <h2>Bruges, Bélgica</h2>
+      <p>A Europa é um continente repleto de destinos turísticos incríveis, oferecendo uma variedade de experiências culturais, históricas e naturais.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://s2.glbimg.com/xnEcMcXiMBgqNx5X8E1xHJOB5XY=/620x455/e.glbimg.com/og/ed/f/original/2018/07/13/praia_algarve.jpg" alt="Algarve">
+      <h2>Praia de Algarve, Portugal</h2>
+      <p>A Praia de Algarve, localizada no sul de Portugal, é conhecida por suas praias deslumbrantes, falésias impressionantes e águas cristalinas.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.bfldr.com/UTM69Z3S/at/9nsm5jfnx69nwqbsqn7q5r/bryan-dijkhuizen-gDGSSLdzRA4-unsplash-LOWRES.jpg?disable=upscale&auto=webp&quality=60&format=pjpg&crop=960%3A540%2Csmart&width=960&height=540" alt="Genebra">
+      <h2>Genebra, Suíça</h2>
+      <p>Genebra é uma cidade vibrante na Suíça, conhecida por sua arquitetura histórica, museus e localização estratégica na costa do Lago Genebra.</p>
+    </div>
+
+     <div class="card">
+      <img src="https://cdn.bfldr.com/UTM69Z3S/at/wxbs3n7wv8p8nnnsgv5zrs3p/eduardo-rodriguez-7GWTKyvUjag-unsplash-LOWRES.jpg?disable=upscale&auto=webp&quality=60&format=pjpg&crop=1600%3A900%2Csmart&width=1600&height=900" alt="Madri">
+      <h2>Madri, Espanha</h2>
+      <p>Madri é a capital da Espanha, conhecida por sua rica cultura, arquitetura histórica e vida noturna agitada.</p>
+    </div>
+
+     <div class="card">
+      <img src="https://cdn.bfldr.com/UTM69Z3S/at/8p4wmx6hwghsr4wcbx3c2f5/gabriella-clare-marino--CCWKnA8zU8-unsplas-LOWRES.jpg?disable=upscale&auto=webp&quality=60&format=pjpg&crop=1600%3A900%2Csmart&width=1600&height=900" alt="Roma">
+      <h2>Roma, Itália</h2>
+      <p>Roma é a capital da Itália, conhecida por sua rica cultura, arquitetura histórica e vida noturna agitada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.bfldr.com/UTM69Z3S/at/3t4fgkmrrbk92q94bw6k6vcs/pexels-matej-simko-809440051-27832058-LOWRES.jpg?disable=upscale&auto=webp&quality=60&format=pjpg&crop=1600%3A900%2Csmart&width=1600&height=900" alt="Lisboa">
+      <h2>Lisboa, Portugal</h2>
+      <p>Lisboa é a capital de Portugal, conhecida por sua rica cultura, arquitetura histórica e vida noturna agitada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.bfldr.com/UTM69Z3S/at/jbntb8vbg7qwsxmt6xks7z/lewis-j-goetz-JbWg7W953LY-unsplash-LOWRES.jpg?disable=upscale&auto=webp&quality=60&format=pjpg&crop=960%3A540%2Csmart&width=960&height=540" alt="Istambul">
+      <h2>Istambul, Turquia</h2>
+      <p>Istambul é a maior cidade da Turquia, conhecida por sua rica cultura, arquitetura histórica e vida noturna agitada.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.bfldr.com/UTM69Z3S/at/ksnbn6jm3xxfxbn5fb93kt6/lala-azizli--dPQTvyoPao-unsplash-LOWRES.jpg?disable=upscale&auto=webp&quality=60&format=pjpg&crop=1600%3A900%2Csmart&width=1600&height=900" alt="Costa Amalfitana">
+      <h2>Costa Amalfitana, Itália</h2>
+      <p>Costa Amalfitana é uma região na Itália, conhecida por suas praias deslumbrantes, vilas encantadoras e paisagens montanhosas.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
